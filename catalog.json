@@ -472,6 +472,17 @@
       "steamAppId": 253230,
       "versions": [
         {
+          "id": "build-27150795",
+          "label": "Build 27150795",
+          "depots": [{ "depotId": 253232, "manifestId": "1853312219188734560" }]
+        },
+        {
+          "id": "64bit-packages",
+          "label": "64bit_packages",
+          "branch": "64bit_packages",
+          "depots": [{ "depotId": 253232, "manifestId": "3102455068199718530" }]
+        },
+        {
           "id": "build-25577316",
           "label": "Build 25577316",
           "depots": [{ "depotId": 253232, "manifestId": "3049932171736837237" }]
@@ -491,6 +502,11 @@
     "bladeandsorcery": {
       "steamAppId": 629730,
       "versions": [
+        {
+          "id": "build-27125791",
+          "label": "Build 27125791",
+          "depots": [{ "depotId": 629731, "manifestId": "185346355272540505" }]
+        },
         {
           "id": "build-25901209",
           "label": "Build 25901209",
@@ -619,6 +635,15 @@
     "conanexiles": {
       "steamAppId": 440900,
       "versions": [
+        {
+          "id": "build-27040835",
+          "label": "Build 27040835",
+          "depots": [
+            { "depotId": 440901, "manifestId": "1061714472075288675" },
+            { "depotId": 440902, "manifestId": "8489631949408852110" },
+            { "depotId": 440903, "manifestId": "4117553855113091513" }
+          ]
+        },
         {
           "id": "build-26551968",
           "label": "Build 26551968",
@@ -850,6 +875,17 @@
       "steamAppId": 427520,
       "versions": [
         {
+          "id": "2.1.26-experimental",
+          "label": "2.1.26 (experimental)",
+          "branch": "2.1.26",
+          "depots": [{ "depotId": 427521, "manifestId": "5625125786915155769" }]
+        },
+        {
+          "id": "2.1.25-experimental",
+          "label": "2.1.25 (experimental)",
+          "depots": [{ "depotId": 427521, "manifestId": "7402997010850313780" }]
+        },
+        {
           "id": "2.1.24",
           "label": "2.1.24",
           "depots": [{ "depotId": 427521, "manifestId": "422768584032543502" }]
@@ -1061,6 +1097,11 @@
     "grimdawn": {
       "steamAppId": 219990,
       "versions": [
+        {
+          "id": "build-26655545",
+          "label": "Build 26655545",
+          "depots": [{ "depotId": 219991, "manifestId": "8464398994049966088" }]
+        },
         {
           "id": "build-25813250",
           "label": "Build 25813250",
@@ -1537,6 +1578,11 @@
       "steamAppId": 275850,
       "versions": [
         {
+          "id": "build-27085133",
+          "label": "Build 27085133",
+          "depots": [{ "depotId": 275851, "manifestId": "8865570872533031603" }]
+        },
+        {
           "id": "build-26540391",
           "label": "Build 26540391",
           "depots": [{ "depotId": 275851, "manifestId": "80048799343616017" }]
@@ -1741,6 +1787,11 @@
       "steamAppId": 457140,
       "versions": [
         {
+          "id": "build-27104481",
+          "label": "Build 27104481",
+          "depots": [{ "depotId": 457141, "manifestId": "2866448361983427721" }]
+        },
+        {
           "id": "build-24423041",
           "label": "Build 24423041",
           "depots": [{ "depotId": 457141, "manifestId": "4837644823067158760" }]
@@ -1871,6 +1922,29 @@
       "steamAppId": 560130,
       "versions": [
         {
+          "id": "build-26326487",
+          "label": "Build 26326487",
+          "depots": [
+            { "depotId": 560131, "manifestId": "2140319774941062854" },
+            { "depotId": 812211, "manifestId": "7793235349351306936" },
+            { "depotId": 812237, "manifestId": "1216853061996828151" },
+            { "depotId": 812238, "manifestId": "5433399161169684718" },
+            { "depotId": 812239, "manifestId": "1868576862701102676" },
+            { "depotId": 812241, "manifestId": "61627058436756915" },
+            { "depotId": 812242, "manifestId": "8128757184136440836" },
+            { "depotId": 812243, "manifestId": "2991966289149468536" },
+            { "depotId": 812251, "manifestId": "1624777655558257931" },
+            { "depotId": 812254, "manifestId": "272507515472291188" },
+            { "depotId": 812257, "manifestId": "846217069547439411" },
+            { "depotId": 812261, "manifestId": "5066153019694411133" },
+            { "depotId": 812262, "manifestId": "2684730521298609783" },
+            { "depotId": 812263, "manifestId": "135054638718580364" },
+            { "depotId": 812264, "manifestId": "9140973938774917736" },
+            { "depotId": 812265, "manifestId": "7728266835374401313" },
+            { "depotId": 812271, "manifestId": "6508604224088293696" }
+          ]
+        },
+        {
           "id": "build-12181035",
           "label": "Build 12181035",
           "depots": [
@@ -1920,6 +1994,11 @@
     "rimworld": {
       "steamAppId": 294100,
       "versions": [
+        {
+          "id": "build-27117547",
+          "label": "Build 27117547",
+          "depots": [{ "depotId": 294104, "manifestId": "2225664268872904678" }]
+        },
         {
           "id": "build-23969874",
           "label": "Build 23969874",
@@ -2136,6 +2215,15 @@
       "steamAppId": 440,
       "versions": [
         {
+          "id": "build-26937511",
+          "label": "Build 26937511",
+          "depots": [
+            { "depotId": 440, "manifestId": "1118032470228587934" },
+            { "depotId": 441, "manifestId": "3768543557605727197" },
+            { "depotId": 232251, "manifestId": "405062544455734512" }
+          ]
+        },
+        {
           "id": "build-26334388",
           "label": "Build 26334388",
           "depots": [
@@ -2193,6 +2281,14 @@
       "steamAppId": 200710,
       "versions": [
         {
+          "id": "build-26774977",
+          "label": "Build 26774977",
+          "depots": [
+            { "depotId": 200711, "manifestId": "8302638119996664232" },
+            { "depotId": 200713, "manifestId": "1937744461698132231" }
+          ]
+        },
+        {
           "id": "build-26319573",
           "label": "Build 26319573",
           "depots": [
@@ -2241,6 +2337,14 @@
     "warthunder": {
       "steamAppId": 236390,
       "versions": [
+        {
+          "id": "build-27137633",
+          "label": "Build 27137633",
+          "depots": [
+            { "depotId": 236391, "manifestId": "960211946172471664" },
+            { "depotId": 236394, "manifestId": "7400372129060695489" }
+          ]
+        },
         {
           "id": "build-26645180",
           "label": "Build 26645180",
@@ -2315,6 +2419,19 @@
       "steamAppId": 292030,
       "versions": [
         {
+          "id": "build-26940956",
+          "label": "Build 26940956",
+          "depots": [
+            { "depotId": 292031, "manifestId": "7928192657969230626" },
+            { "depotId": 292032, "manifestId": "1142296228915209742" },
+            { "depotId": 292033, "manifestId": "5639169236463762487" },
+            { "depotId": 292034, "manifestId": "4301163518701837783" },
+            { "depotId": 292036, "manifestId": "4837588545923117219" },
+            { "depotId": 292042, "manifestId": "2000557428830649838" },
+            { "depotId": 370009, "manifestId": "3282150273169308540" }
+          ]
+        },
+        {
           "id": "build-26238013",
           "label": "Build 26238013",
           "depots": [
@@ -2386,6 +2503,17 @@
     "x4foundations": {
       "steamAppId": 392160,
       "versions": [
+        {
+          "id": "9.00-hotfix-1",
+          "label": "9.00 Hotfix 1",
+          "depots": [
+            { "depotId": 392161, "manifestId": "4225550057772253293" },
+            { "depotId": 392162, "manifestId": "5568255750360583814" },
+            { "depotId": 392163, "manifestId": "2745579131613755056" },
+            { "depotId": 392166, "manifestId": "1428443897261327369" },
+            { "depotId": 942198, "manifestId": "5742520538671173936" }
+          ]
+        },
         {
           "id": "9.00",
           "label": "9.00",
